@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "metrology": {
+      "command": "metrology-mcp",
+      "args": [
+        "serve",
+        "--allow-root", "/absolute/path/to/survey/images",
+        "--output-root", "/absolute/path/to/survey/output",
+        "--audit-log", "/absolute/path/to/survey/audit.jsonl"
+      ]
+    }
+  }
+}
